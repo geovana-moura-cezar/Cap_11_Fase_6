@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class MetaFinanceira {
 
-    private long idMeta;
+    private long idMetaFinanceira;
     private String nome;
     private String descricao;
     private double valorObjetivo;
@@ -12,40 +12,42 @@ public class MetaFinanceira {
     private LocalDate dataLimite;
     private long idUsuario;
 
-    public MetaFinanceira(long idMeta, String nome, double valorObjetivo, double valorAtual, long idUsuario) {
-        this.idMeta = idMeta;
+    public MetaFinanceira(String nome, double valorObjetivo, double valorAtual, long idUsuario) {
         this.nome = nome;
         this.valorObjetivo = valorObjetivo;
         this.valorAtual = valorAtual;
         this.idUsuario = idUsuario;
     }
 
-    public MetaFinanceira(double valorObjetivo, double valorAtual, String nome, long idUsuario, long idMeta, String descricao) {
+
+    public MetaFinanceira(String nome, double valorObjetivo, double valorAtual, long idUsuario, String descricao) {
+        this.nome = nome;
         this.valorObjetivo = valorObjetivo;
         this.valorAtual = valorAtual;
-        this.nome = nome;
         this.idUsuario = idUsuario;
-        this.idMeta = idMeta;
         this.descricao = descricao;
     }
 
-    public MetaFinanceira(LocalDate dataLimite, long idMeta, long idUsuario, String nome, double valorAtual, double valorObjetivo) {
-        this.dataLimite = dataLimite;
-        this.idMeta = idMeta;
-        this.idUsuario = idUsuario;
+    public MetaFinanceira(String nome, double valorObjetivo, double valorAtual, long idUsuario, LocalDate dataLimite) {
         this.nome = nome;
-        this.valorAtual = valorAtual;
         this.valorObjetivo = valorObjetivo;
+        this.valorAtual = valorAtual;
+        this.idUsuario = idUsuario;
+        this.dataLimite = dataLimite;
     }
 
-    public MetaFinanceira(LocalDate dataLimite, String descricao, long idMeta, long idUsuario, String nome, double valorAtual, double valorObjetivo) {
+    public MetaFinanceira(String nome, double valorObjetivo, double valorAtual, long idUsuario, LocalDate dataLimite, String descricao) {
+        this.nome = nome;
+        this.valorObjetivo = valorObjetivo;
+        this.valorAtual = valorAtual;
+        this.idUsuario = idUsuario;
         this.dataLimite = dataLimite;
         this.descricao = descricao;
-        this.idMeta = idMeta;
-        this.idUsuario = idUsuario;
-        this.nome = nome;
-        this.valorAtual = valorAtual;
-        this.valorObjetivo = valorObjetivo;
+    }
+
+
+    public long getIdMetaFinanceira() {
+        return idMetaFinanceira;
     }
 
     public LocalDate getDataLimite() {
@@ -62,14 +64,6 @@ public class MetaFinanceira {
 
     public void setDescricao(String descricao) {
         this.descricao = descricao;
-    }
-
-    public long getIdMeta() {
-        return idMeta;
-    }
-
-    public void setIdMeta(long idMeta) {
-        this.idMeta = idMeta;
     }
 
     public long getIdUsuario() {

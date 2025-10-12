@@ -13,8 +13,14 @@ public class Transacao {
     private long idCategoria;
     private long idUsuario;
 
-    public Transacao(long idTransacao, String nome, double valor, LocalDate dataMovimento, long idUsuario, long idCategoria) {
-        this.idTransacao = idTransacao;
+    public Transacao( String nome, double valor, long idUsuario, long idCategoria) {
+        this.nome = nome;
+        this.valor = valor;
+        this.idUsuario = idUsuario;
+        this.idCategoria = idCategoria;
+    }
+
+    public Transacao( String nome, double valor, LocalDate dataMovimento, long idUsuario, long idCategoria) {
         this.nome = nome;
         this.valor = valor;
         this.dataMovimento = dataMovimento;
@@ -22,34 +28,32 @@ public class Transacao {
         this.idCategoria = idCategoria;
     }
 
-    public Transacao(double valor, String nome, long idUsuario, long idTransacao, long idCategoria, String descricao, LocalDate dataMovimento) {
-        this.valor = valor;
+    public Transacao(String nome, double valor, LocalDate dataMovimento, long idUsuario, long idCategoria, String descricao) {
         this.nome = nome;
+        this.valor = valor;
+        this.dataMovimento = dataMovimento;
         this.idUsuario = idUsuario;
-        this.idTransacao = idTransacao;
         this.idCategoria = idCategoria;
         this.descricao = descricao;
-        this.dataMovimento = dataMovimento;
     }
 
-    public Transacao(LocalDate dataMovimento, long idCategoria, long idTransacao, long idUsuario, String nome, double valor, LocalDate vencimento) {
-        this.dataMovimento = dataMovimento;
-        this.idCategoria = idCategoria;
-        this.idTransacao = idTransacao;
-        this.idUsuario = idUsuario;
+
+    public Transacao( String nome, double valor, LocalDate dataMovimento, long idUsuario, long idCategoria, String descricao, LocalDate vencimento) {
         this.nome = nome;
         this.valor = valor;
+        this.dataMovimento = dataMovimento;
+        this.idUsuario = idUsuario;
+        this.idCategoria = idCategoria;
+        this.descricao = descricao;
         this.vencimento = vencimento;
     }
 
-    public Transacao(LocalDate dataMovimento, String descricao, long idCategoria, long idTransacao, long idUsuario, String nome, double valor, LocalDate vencimento) {
-        this.dataMovimento = dataMovimento;
-        this.descricao = descricao;
-        this.idCategoria = idCategoria;
-        this.idTransacao = idTransacao;
-        this.idUsuario = idUsuario;
+    public Transacao(String nome, double valor, LocalDate dataMovimento, long idUsuario, long idTransacao, LocalDate vencimento) {
         this.nome = nome;
         this.valor = valor;
+        this.dataMovimento = dataMovimento;
+        this.idUsuario = idUsuario;
+        this.idTransacao = idTransacao;
         this.vencimento = vencimento;
     }
 
@@ -79,10 +83,6 @@ public class Transacao {
 
     public long getIdTransacao() {
         return idTransacao;
-    }
-
-    public void setIdTransacao(long idTransacao) {
-        this.idTransacao = idTransacao;
     }
 
     public long getIdUsuario() {
