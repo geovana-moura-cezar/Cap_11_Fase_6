@@ -12,11 +12,10 @@ public class Usuario {
     private String email;
     private String senha;
 
-    public Usuario(String cpf, LocalDate dataNascimento, String email, long idUsuario, String nome, String senha, String sobrenome) {
+    public Usuario(String cpf, LocalDate dataNascimento, String email, String nome, String senha, String sobrenome) {
         this.cpf = cpf;
         this.dataNascimento = dataNascimento;
         this.email = email;
-        this.idUsuario = idUsuario;
         this.nome = nome;
         this.senha = senha;
         this.sobrenome = sobrenome;
@@ -50,9 +49,6 @@ public class Usuario {
         return idUsuario;
     }
 
-    public void setIdUsuario(long idUsuario) {
-        this.idUsuario = idUsuario;
-    }
 
     public String getNome() {
         return nome;

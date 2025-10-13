@@ -1,27 +1,22 @@
 package br.com.fiap.model;
 
 public class Categoria {
+
     private long idCategoria;
     private String nome;
     private String tipo;
 
-    public Categoria(long idCategoria, String tipo) {
-        this.idCategoria = idCategoria;
+    public Categoria(String tipo) {
         this.tipo = tipo;
     }
 
-    public Categoria(long idCategoria, String nome, String tipo) {
-        this.idCategoria = idCategoria;
+    public Categoria(String nome, String tipo) {
         this.nome = nome;
         this.tipo = tipo;
     }
 
     public long getIdCategoria() {
         return idCategoria;
-    }
-
-    public void setIdCategoria(long idCategoria) {
-        this.idCategoria = idCategoria;
     }
 
     public String getNome() {

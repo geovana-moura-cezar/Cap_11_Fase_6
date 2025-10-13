@@ -2,26 +2,21 @@ package br.com.fiap.model;
 
 public class ContaBancaria {
 
-    private long idConta;
+    private long idContaBancaria;
     private String nomeBanco;
-    private String numerCartao;
+    private String numeroCartao;
     private double saldoAtual;
     private long idUsuario;
 
-    public ContaBancaria(long idConta, long idUsuario, String nomeBanco, String numerCartao, double saldoAtual) {
-        this.idConta = idConta;
+    public ContaBancaria(long idUsuario, String nomeBanco, String numeroCartao, double saldoAtual) {
         this.idUsuario = idUsuario;
         this.nomeBanco = nomeBanco;
-        this.numerCartao = numerCartao;
+        this.numeroCartao = numeroCartao;
         this.saldoAtual = saldoAtual;
     }
 
-    public long getIdConta() {
-        return idConta;
-    }
-
-    public void setIdConta(long idConta) {
-        this.idConta = idConta;
+    public long getIdContaBancaria() {
+        return idContaBancaria;
     }
 
     public long getIdUsuario() {
@@ -40,12 +35,12 @@ public class ContaBancaria {
         this.nomeBanco = nomeBanco;
     }
 
-    public String getNumerCartao() {
-        return numerCartao;
+    public String getNumeroCartao() {
+        return numeroCartao;
     }
 
-    public void setNumerCartao(String numerCartao) {
-        this.numerCartao = numerCartao;
+    public void setNumeroCartao(String numerCartao) {
+        this.numeroCartao = numerCartao;
     }
 
     public double getSaldoAtual() {

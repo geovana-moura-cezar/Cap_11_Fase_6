@@ -7,19 +7,17 @@ public class Telefone {
     private String numero;
     private long idUsuario;
 
-    public Telefone(String ddd, long idTelefone, long idUsuario, String numero) {
+    public Telefone(String ddi, String ddd, String numero, long idUsuario) {
+        this.ddi = ddi;
         this.ddd = ddd;
-        this.idTelefone = idTelefone;
-        this.idUsuario = idUsuario;
         this.numero = numero;
+        this.idUsuario = idUsuario;
     }
 
-    public Telefone(String ddd, String ddi, long idTelefone, long idUsuario, String numero) {
+    public Telefone(String ddd, String numero, long idUsuario) {
         this.ddd = ddd;
-        this.ddi = ddi;
-        this.idTelefone = idTelefone;
-        this.idUsuario = idUsuario;
         this.numero = numero;
+        this.idUsuario = idUsuario;
     }
 
     public String getDdd() {
@@ -42,9 +40,7 @@ public class Telefone {
         return idTelefone;
     }
 
-    public void setIdTelefone(long idTelefone) {
-        this.idTelefone = idTelefone;
-    }
+
 
     public long getIdUsuario() {
         return idUsuario;

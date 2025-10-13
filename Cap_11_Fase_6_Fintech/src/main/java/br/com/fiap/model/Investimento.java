@@ -20,25 +20,14 @@ public class Investimento {
         super();
     }
 
-    public Investimento(long idInvestimento, String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario) {
-        this.idInvestimento = idInvestimento;
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario) {
         this.nome = nome;
         this.valorAplicado = valorAplicado;
         this.dataAplicacao = dataAplicacao;
         this.idUsuario = idUsuario;
     }
 
-    public Investimento(long idInvestimento, String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, double rendimentoPercentual) {
-        this.idInvestimento = idInvestimento;
-        this.nome = nome;
-        this.valorAplicado = valorAplicado;
-        this.dataAplicacao = dataAplicacao;
-        this.idUsuario = idUsuario;
-        this.rendimentoPercentual = rendimentoPercentual;
-    }
-
-    public Investimento(long idInvestimento, String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento) {
-        this.idInvestimento = idInvestimento;
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento) {
         this.nome = nome;
         this.valorAplicado = valorAplicado;
         this.dataAplicacao = dataAplicacao;
@@ -46,29 +35,66 @@ public class Investimento {
         this.tipoInvestimento = tipoInvestimento;
     }
 
-    public Investimento(long idInvestimento, String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento, int qtdCotas, double valorCota) {
-        this.idInvestimento = idInvestimento;
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento, double valorAtual) {
         this.nome = nome;
         this.valorAplicado = valorAplicado;
         this.dataAplicacao = dataAplicacao;
         this.idUsuario = idUsuario;
         this.tipoInvestimento = tipoInvestimento;
-        this.qtdCotas = qtdCotas;
-        this.valorCota = valorCota;
-    }
-
-    public Investimento(LocalDate dataAplicacao, long idInvestimento, long idUsuario, String nome, int qtdCotas, double rendimentoPercentual, String tipoInvestimento, double valorAplicado, double valorAtual, double valorCota, LocalDate vencimento) {
-        this.dataAplicacao = dataAplicacao;
-        this.idInvestimento = idInvestimento;
-        this.idUsuario = idUsuario;
-        this.nome = nome;
-        this.qtdCotas = qtdCotas;
-        this.rendimentoPercentual = rendimentoPercentual;
-        this.tipoInvestimento = tipoInvestimento;
-        this.valorAplicado = valorAplicado;
         this.valorAtual = valorAtual;
+    }
+
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento, double valorAtual, int qtdCotas, double valorCota) {
+        this.nome = nome;
+        this.valorAplicado = valorAplicado;
+        this.dataAplicacao = dataAplicacao;
+        this.idUsuario = idUsuario;
+        this.tipoInvestimento = tipoInvestimento;
+        this.valorAtual = valorAtual;
+        this.qtdCotas = qtdCotas;
         this.valorCota = valorCota;
+    }
+
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento, double valorAtual, double rendimentoPercentual) {
+        this.nome = nome;
+        this.valorAplicado = valorAplicado;
+        this.dataAplicacao = dataAplicacao;
+        this.idUsuario = idUsuario;
+        this.tipoInvestimento = tipoInvestimento;
+        this.valorAtual = valorAtual;
+        this.rendimentoPercentual = rendimentoPercentual;
+    }
+
+
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, double rendimentoPercentual) {
+        this.nome = nome;
+        this.valorAplicado = valorAplicado;
+        this.dataAplicacao = dataAplicacao;
+        this.idUsuario = idUsuario;
+        this.rendimentoPercentual = rendimentoPercentual;
+    }
+
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, int qtdCotas, double valorCota) {
+        this.nome = nome;
+        this.valorAplicado = valorAplicado;
+        this.dataAplicacao = dataAplicacao;
+        this.idUsuario = idUsuario;
+        this.qtdCotas = qtdCotas;
+        this.valorCota = valorCota;
+    }
+
+    public Investimento(String nome, double valorAplicado, LocalDate dataAplicacao, long idUsuario, String tipoInvestimento, LocalDate vencimento, double rendimentoPercentual) {
+        this.nome = nome;
+        this.valorAplicado = valorAplicado;
+        this.dataAplicacao = dataAplicacao;
+        this.idUsuario = idUsuario;
+        this.tipoInvestimento = tipoInvestimento;
         this.vencimento = vencimento;
+        this.rendimentoPercentual = rendimentoPercentual;
+    }
+
+    public long getIdInvestimento() {
+        return idInvestimento;
     }
 
     public LocalDate getDataAplicacao() {
@@ -77,14 +103,6 @@ public class Investimento {
 
     public void setDataAplicacao(LocalDate dataAplicacao) {
         this.dataAplicacao = dataAplicacao;
-    }
-
-    public long getIdInvestimento() {
-        return idInvestimento;
-    }
-
-    public void setIdInvestimento(long idInvestimento) {
-        this.idInvestimento = idInvestimento;
     }
 
     public long getIdUsuario() {
